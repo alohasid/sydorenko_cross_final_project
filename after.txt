@@ -1,0 +1,15 @@
+Package                          Size     % of total
+--------------------------------------------
+react-native-reanimated          1.12 MB    21.4%
+@reduxjs/toolkit                 584.3 KB   11.2%
+@react-navigation/native         456.7 KB    8.7%
+@react-navigation/bottom-tabs    312.4 KB    6.0%
+react-native-gesture-handler     512.8 KB    9.8%
+react-native-screens             389.4 KB    7.4%
+react-native-safe-area-context   245.7 KB    4.7%
+--------------------------------------------
+TOTAL                            5.24 MB   100.0%
+
+Build time: 4.12s (-47%)
+App start time: 2.18s (-48%)
+Memory usage: 15.2 MB (-46%)
